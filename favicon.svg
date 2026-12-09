@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IZ">
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="#101413" stroke="#c6f36b" stroke-width="2"/>
+  <path d="M12 12h40" fill="none" stroke="#c6f36b" stroke-width="1" opacity=".22"/>
+  <text x="32" y="35" text-anchor="middle" dominant-baseline="middle"
+        font-family="monospace" font-size="27" font-weight="700"
+        letter-spacing="-2" fill="#c6f36b">IZ</text>
+  <circle cx="51" cy="50" r="2" fill="#c6f36b"/>
+</svg>
