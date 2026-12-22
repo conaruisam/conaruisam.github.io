@@ -4,7 +4,6 @@
   const STORAGE_KEY = "portfolio-consent-v1";
   const CONSENT_VERSION = 1;
   const CONSENT_TTL_MS = 180 * 24 * 60 * 60 * 1000;
-  const GA_ID = "G-HGMY8B2KGS";
   const GTM_ID = "GTM-NDZC5724";
 
   const banner = document.querySelector("[data-cookie-banner]");
@@ -95,14 +94,8 @@
       ad_user_data: "denied",
       ad_personalization: "denied"
     });
-    window.gtag("js", new Date());
-    window.gtag("config", GA_ID);
-
-    const googleTag = document.createElement("script");
-    googleTag.async = true;
-    googleTag.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-    document.head.appendChild(googleTag);
-
+    // The GTM container already configures GA4 for G-HGMY8B2KGS.
+    // Load only GTM to avoid initializing the same GA4 destination twice.
     window.dataLayer.push({
       "gtm.start": Date.now(),
       event: "gtm.js"
