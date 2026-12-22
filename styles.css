@@ -20,10 +20,8 @@
 .cookie-banner a,.privacy-content a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .cookie-actions{display:flex;flex-direction:column;gap:9px;min-width:170px}
 .cookie-button{min-height:43px;padding:10px 14px;font:700 11px Manrope,system-ui,sans-serif;cursor:pointer;border:1px solid var(--line);transition:background .2s,border-color .2s}
-.cookie-button-primary{background:var(--accent);color:#111710;border-color:var(--accent)}
-.cookie-button-primary:hover{background:#d8ff8d}
-.cookie-button-secondary{background:transparent;color:var(--text)}
-.cookie-button-secondary:hover{border-color:rgba(198,243,107,.6);color:var(--accent)}
+.cookie-button-primary,.cookie-button-secondary{background:transparent;color:var(--text);border-color:rgba(198,243,107,.45)}
+.cookie-button-primary:hover,.cookie-button-secondary:hover{background:rgba(198,243,107,.1);border-color:var(--accent);color:var(--accent)}
 .cookie-preferences{background:transparent;border:0;padding:0;color:var(--muted);font:10px 'DM Mono',monospace;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .cookie-preferences:hover,.footer .footer-legal:hover{color:var(--accent)}
 .footer .footer-legal{color:var(--muted);font:10px 'DM Mono',monospace;text-decoration:none}
